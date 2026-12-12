@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-who"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "who(1)-compatible logged-in users reporter"
+upstream = []
+
+[contract]
+provides = ["who"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
