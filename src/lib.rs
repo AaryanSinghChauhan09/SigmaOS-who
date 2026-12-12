@@ -61,25 +61,9 @@ pub fn fmt_time(t: i64) -> String {
     let months = [
         "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
     ];
-    format!(
-        "{} {:02} {:02}:{:02}",
-        months[(m - 1) as usize],
-        d,
-        secs / 3600,
-        (secs % 3600) / 60
-    )
-    .replace(
-        &format!("{} {}", months[(m - 1) as usize], d),
-        &format!("{} {}", months[(m - 1) as usize], d),
-    );
-    // pad day to width 2? GNU who pads day to 2 chars: "Jan  5" — handle:
-    let _ = (y,);
+    let _ = y;
     let mon = months[(m - 1) as usize];
-    if d < 10 {
-        format!("{mon} {d:2} {:02}:{:02}", secs / 3600, (secs % 3600) / 60)
-    } else {
-        format!("{mon} {d} {:02}:{:02}", secs / 3600, (secs % 3600) / 60)
-    }
+    format!("{mon} {d:02} {:02}:{:02}", secs / 3600, (secs % 3600) / 60)
 }
 
 fn civil_from_days(z: i64) -> (i64, u32, u32) {

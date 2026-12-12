@@ -1,5 +1,4 @@
-use pretty_assertions::assert_eq;
-use sigmaos_who::{fmt_time, read_utmp, UtmpEntry};
+use sigmaos_who::{fmt_time, read_utmp};
 
 #[test]
 fn fmt_time_known() {
