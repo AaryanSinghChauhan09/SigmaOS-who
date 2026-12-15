@@ -127,7 +127,7 @@ fn usage(status: i32) -> ! {
 }
 
 fn help_text() -> String {
-    format!(
+    with_translation_note_string(format!(
         concat!(
             "Usage: {} [OPTION]... [ FILE | ARG1 ARG2 ]\n",
             "Print information about users who are currently logged in.\n",
@@ -161,7 +161,19 @@ fn help_text() -> String {
         prog(),
         UTMP_FILE,
         WTMP_FILE
-    )
+    ))
+}
+
+/// emit_ancillary_info translation-bugs note placement.
+fn with_translation_note_string(mut s: String) -> String {
+    if !sigmaos_who::lc_messages_is_en() {
+        if let Some(i) = s.find("\nFull documentation") {
+            let tail = s.split_off(i + 1);
+            s.push_str("Report any translation bugs to <https://translationproject.org/team/>\n");
+            s.push_str(&tail);
+        }
+    }
+    s
 }
 
 const VERSION: &str = "who (GNU coreutils) 9.4\n\
