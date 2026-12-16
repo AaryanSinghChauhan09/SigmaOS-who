@@ -219,7 +219,7 @@ fn parse_args(args: &[OsString], o: &mut Opts) -> Vec<OsString> {
             let lo = if matches.len() == 1 {
                 matches[0]
             } else if matches.is_empty() {
-                opt_error(&format!("unrecognized option '--{name}'"));
+                opt_error(&format!("unrecognized option '--{long}'"));
             } else if let Some(exact) = matches.iter().find(|lo| lo.name == name) {
                 exact
             } else {
@@ -229,7 +229,7 @@ fn parse_args(args: &[OsString], o: &mut Opts) -> Vec<OsString> {
                     .collect::<Vec<_>>()
                     .join(" ");
                 opt_error(&format!(
-                    "option '--{name}' is ambiguous; possibilities: {list}"
+                    "option '--{long}' is ambiguous; possibilities: {list}"
                 ));
             };
             if has_eq {
