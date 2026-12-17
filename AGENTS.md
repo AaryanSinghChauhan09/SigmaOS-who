@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - who(1)-compatible logged-in users reporter
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-who-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
