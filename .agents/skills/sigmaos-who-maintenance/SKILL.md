@@ -1,6 +1,6 @@
 ---
 name: sigmaos-who-maintenance
-description: Maintain SigmaOS-who (system): who(1)-compatible logged-in users reporter
+description: "Maintain SigmaOS-who (system): who(1)-compatible logged-in users reporter"
 ---
 
 # SigmaOS-who Maintenance & Parity Skill
