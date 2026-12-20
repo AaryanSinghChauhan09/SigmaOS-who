@@ -222,6 +222,10 @@ fn parse_args(args: &[OsString], o: &mut Opts) -> Vec<OsString> {
                 opt_error(&format!("unrecognized option '--{long}'"));
             } else if let Some(exact) = matches.iter().find(|lo| lo.name == name) {
                 exact
+            } else if matches.iter().all(|m| m.val == matches[0].val) {
+                // glibc: equivalent candidates (same val/has_arg) are
+                // not ambiguous — first in longopts[] wins.
+                matches[0]
             } else {
                 let list = matches
                     .iter()
