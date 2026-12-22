@@ -17,7 +17,7 @@
 
 ## Contract
 
-- Provides:  who
+- Provides:  `who`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
