@@ -8,7 +8,7 @@ description = "who(1)-compatible logged-in users reporter"
 upstream = []
 
 [contract]
-provides = ["who"]
+provides = ["sigmaos-who", "who"]
 depends_on = []
 
 [maturity]
