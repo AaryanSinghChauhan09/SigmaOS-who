@@ -13,7 +13,7 @@
 - Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
 - Tests: 12 AAA-pattern integration tests under `tests/` covering utmp parsing, time/idle formatting, tty stat, host strings, and CLI paths.
 - Differential verification: byte-identical stdout/stderr/exit status vs GNU coreutils `who` 9.4 across all options (`-a -b -d -H -l -p -q -r -s -t -T -u`, `--lookup`, `-m`/`am i`) on `/var/run/utmp` and `/var/log/wtmp`, plus help/version/error paths.
-- Faithful port of coreutils `who.c` + `lib/readutmp.c`: glibc `struct utmp` parsing, desirable-entry filter, Raspbian/Alpine boot-time fixups, runlevel NUL-byte semantics.
+- SigmaOS-native `who` + `readutmp`: glibc `struct utmp` parsing, desirable-entry filter, boot-time fixups, runlevel NUL-byte semantics.
 
 ## Contract
 
