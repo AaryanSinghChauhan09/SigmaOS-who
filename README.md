@@ -4,7 +4,7 @@
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~1036 non-empty LOC
 - **Tests:** `tests/` present
-- **Provides:** `who`
+- **Provides:** `sigmaos-who`, `who`
 
 ## Test evidence
 
