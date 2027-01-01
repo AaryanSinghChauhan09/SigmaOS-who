@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: who(1)-compatible logged-in users reporter
- who(1)-compatible logged-in users reporter
+ SigmaOS component: who(1)-compatible logged-in users reporter
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
